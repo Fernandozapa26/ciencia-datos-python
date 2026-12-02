@@ -268,3 +268,51 @@ La actividad permitió transformar los resultados
 estadísticos de las semanas anteriores en visualizaciones
 comprensibles, verificables y responsables, fortaleciendo
 las competencias de análisis y comunicación de datos.
+
+
+
+
+
+## Semana 8 — Integración y reestructuración de datos
+
+### Objetivo
+
+Integrar fuentes de información académica simulada mediante Pandas, aplicando controles de cardinalidad, calidad y trazabilidad.
+
+### Operaciones desarrolladas
+
+- Integración de tablas mediante merge().
+- Validación de relaciones uno a uno y muchos a uno.
+- Auditoría de duplicados y llaves incompletas.
+- Agrupación de evidencias por aprendiz.
+- Concatenación de diferentes periodos.
+- Transformación de datos mediante melt() y pivot().
+- Documentación de metadatos e incidencias.
+
+### Resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Registros recibidos | 19 |
+| Registros aptos | 11 |
+| Eventos recibidos | 24 |
+| Eventos vinculados | 21 |
+| Incidencias detectadas | 3 |
+| Registros de dos periodos | 14 |
+| Registros en formato largo | 22 |
+
+### Reproducibilidad
+
+Abrir el notebook:
+
+notebooks/Laboratorio_Semana_08_Integracion_Reestructuracion.ipynb
+
+Seleccionar el entorno virtual del proyecto y ejecutar todas las celdas en orden.
+
+Los resultados se almacenan en data/processed/ y la documentación complementaria en docs/.
+
+### Conclusión
+
+La integración de fuentes requiere validar previamente sus llaves, granularidad y cardinalidad para evitar duplicaciones y alteraciones de los indicadores.
+
+Los datos utilizados son ficticios y tienen fines académicos.

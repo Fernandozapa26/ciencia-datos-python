@@ -1,0 +1,4 @@
+﻿id_incidente,fuente,clave_afectada,tipo,impacto,regla,decision,verificacion,estado
+INC-001,evidencias_simuladas_semana8.csv,EV-003,Identificador duplicado,Sobreconteo de evidencias,id_evidencia debe ser único,Excluir la repetición de la copia de trabajo,Un duplicado detectado,Controlado
+INC-002,evidencias_simuladas_semana8.csv,EV-901,Llave incompleta,Imposibilidad de identificar al aprendiz,Documento y ficha obligatorios,Excluir del cruce y conservar en fuente original,Una llave incompleta detectada,Pendiente de corrección
+INC-003,evidencias_simuladas_semana8.csv,EV-900,Sin correspondencia,Evento no asociado al universo apto,La llave debe existir en la base apta,Excluir de los indicadores,Un evento left_only detectado,Pendiente de revisión

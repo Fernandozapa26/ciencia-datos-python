@@ -1,0 +1,7 @@
+﻿archivo,origen,granularidad,clave_candidata,fecha_corte,licencia,restricciones
+semana5_seguimiento_transformado.csv,Práctica semanas 3–5 (simulación didáctica),Registro de seguimiento; algunos documentos con conflicto,documento+ficha (validar),2026-10-18,No aplica (datos simulados),No identificar ni medir personas reales; exclusiones de calidad
+catalogo_fichas_simulado.csv,"Catálogo sintético, Semana 8",Una fila por ficha,ficha,2026-10-18,No aplica (datos simulados),No es catálogo institucional SENA
+evidencias_simuladas_semana8.csv,"Evidencias sintéticas, Semana 8",Una fila por evento de evidencia,id_evidencia,2026-10-18,No aplica (datos simulados),"Contiene duplicado, huérfano y clave nula intencionales"
+seguimiento_periodo_b_simulado.csv,"Seguimiento sintético adicional, Semana 8","Registro por documento, ficha y periodo",documento+ficha+periodo,2026-11-22,No aplica (datos simulados),No representa medición longitudinal real
+seguimiento_integrado,Procesamiento Semana 8,Registro académico apto,documento+ficha,2026-10-18,No aplica (datos simulados),Conservar el universo de 11 registros
+cupos_formacion_profesional,Datos Abiertos Colombia - SENA,Información agregada por ficha y periodo,Por verificar,Por verificar,Por verificar,No integrar directamente con registros individuales ficticios

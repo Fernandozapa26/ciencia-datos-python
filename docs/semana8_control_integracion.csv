@@ -1,0 +1,6 @@
+﻿operacion,llave,relacion,control,filas_antes,filas_despues
+Seguimiento y catálogo,ficha,N:1,many_to_one,11,11
+Auditoría de evidencias,documento + ficha,N:1,many_to_one,22,22
+Seguimiento y resumen de evidencias,documento + ficha,1:1,one_to_one,11,11
+Concatenación de periodos,documento + ficha + periodo,Apilamiento,Clave compuesta,14,14
+Transformación de notas,documento + ficha + componente,Ancho a largo,Reversibilidad,11,22

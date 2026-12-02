@@ -1,0 +1,23 @@
+﻿id_evidencia,documento,ficha,tipo_evidencia,estado_entrega,fecha_registro,fuente_registro,prioridad_revision,_merge
+EV-001,1001,287001,Conocimiento,Entregada,2026-10-03,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-002,1002,287001,Conocimiento,En revisión,2026-10-04,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-003,1002,287001,Desempeño,Pendiente,2026-10-05,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-004,1003,287001,Conocimiento,Pendiente,2026-10-05,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-005,1003,287001,Desempeño,Entregada,2026-10-06,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-006,1003,287001,Producto,En revisión,2026-10-07,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-007,1004,287001,Conocimiento,Entregada,2026-10-06,SIMULADO_EVIDENCIAS_S8,Prioridad alta,both
+EV-008,1005,287001,Conocimiento,En revisión,2026-10-07,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-009,1005,287001,Desempeño,Pendiente,2026-10-08,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-010,1006,287001,Conocimiento,Pendiente,2026-10-08,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-011,1006,287001,Desempeño,Entregada,2026-10-09,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-012,1006,287001,Producto,En revisión,2026-10-10,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-013,1008,287001,Conocimiento,Entregada,2026-10-09,SIMULADO_EVIDENCIAS_S8,Prioridad alta,both
+EV-014,1013,287001,Conocimiento,En revisión,2026-10-10,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-015,1013,287001,Desempeño,Pendiente,2026-10-11,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-016,1016,287001,Conocimiento,Pendiente,2026-10-11,SIMULADO_EVIDENCIAS_S8,Prioridad preventiva,both
+EV-017,1016,287001,Desempeño,Entregada,2026-10-12,SIMULADO_EVIDENCIAS_S8,Prioridad preventiva,both
+EV-018,1016,287001,Producto,En revisión,2026-10-13,SIMULADO_EVIDENCIAS_S8,Prioridad preventiva,both
+EV-019,1017,287001,Conocimiento,Entregada,2026-10-12,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-020,1018,287001,Conocimiento,En revisión,2026-10-13,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-021,1018,287001,Desempeño,Pendiente,2026-10-14,SIMULADO_EVIDENCIAS_S8,Seguimiento habitual,both
+EV-900,9999,287001,Producto,Pendiente,2026-10-16,SIMULADO_EVIDENCIAS_S8,,left_only
