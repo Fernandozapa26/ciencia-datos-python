@@ -1,0 +1,5 @@
+﻿periodo,indicador,valor,unidad,denominador,fuentes,fecha_corte,hipotesis,limites,accion_de_verificacion
+2026-10-11,Incremento semanal,86.67,%,15 eventos de la semana anterior,Evidencias simuladas S8 y S9,2026-11-22,Posible concentración de entregas,No demuestra mejora académica,Revisar calendario de entregas
+2026-11-01,Disminución semanal,-45.45,%,22 eventos de la semana anterior,Evidencias simuladas S8 y S9,2026-11-22,Posible reducción de registros,No demuestra menor desempeño,Verificar fechas y cobertura de captura
+2026-11-15,Incremento semanal,60.0,%,10 eventos de la semana anterior,Evidencias simuladas S8 y S9,2026-11-22,Posible acumulación de actividades,No permite establecer causalidad,Contrastar con el calendario académico
+2026-11-22,Disminución semanal,-50.0,%,16 eventos de la semana anterior,Evidencias simuladas S8 y S9,2026-11-22,Posible disminución de actividades,No equivale a una tasa de incumplimiento,Revisar actividades programadas

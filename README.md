@@ -316,3 +316,57 @@ Los resultados se almacenan en data/processed/ y la documentación complementari
 La integración de fuentes requiere validar previamente sus llaves, granularidad y cardinalidad para evitar duplicaciones y alteraciones de los indicadores.
 
 Los datos utilizados son ficticios y tienen fines académicos.
+
+
+## Semana 9 — Series temporales y tendencias con Pandas
+
+### Objetivo
+
+Analizar la evolución temporal de eventos académicos simulados mediante operaciones de conversión, agrupación y análisis de fechas.
+
+### Resultados obtenidos
+
+| Indicador | Resultado |
+|---|---:|
+| Registros académicos de referencia | 11 |
+| Eventos recibidos | 170 |
+| Fechas imposibles | 2 |
+| Fechas ausentes | 1 |
+| Fechas posteriores al corte | 1 |
+| Eventos temporales válidos | 166 |
+| Periodos semanales | 12 |
+| Cambios relevantes | 4 |
+
+Fecha de corte: 22 de noviembre de 2026.
+
+### Operaciones desarrolladas
+
+- Conversión y auditoría de fechas.
+- Extracción de componentes del calendario.
+- Agrupaciones diarias, semanales y mensuales.
+- Medias móviles y valores acumulados.
+- Diferencias y variaciones porcentuales.
+- Identificación de cambios relevantes.
+
+### Regla de detección de cambios
+
+Se considera relevante un cambio cuando cumple simultáneamente:
+
+- Variación porcentual absoluta igual o superior al 40 %.
+- Diferencia absoluta igual o superior a 5 eventos.
+
+Estos umbrales son didácticos y no institucionales.
+
+### Reproducibilidad
+
+Ejecutar el notebook:
+
+notebooks/Laboratorio_Semana_09_Series_Temporales.ipynb
+
+Los resultados se almacenan en data/processed/, las visualizaciones en outputs/ y la documentación en docs/.
+
+### Conclusión
+
+El análisis temporal permite identificar tendencias y fluctuaciones en los eventos registrados. Sin embargo, los cambios observados no demuestran por sí mismos variaciones en el desempeño académico.
+
+Todos los datos utilizados son ficticios y tienen fines exclusivamente educativos.

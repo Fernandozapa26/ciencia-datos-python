@@ -1,0 +1,4 @@
+fuente,origen,unidad,fecha_corte,clave,observaciones
+auditoria_join_evidencias_semana8.csv,Práctica Semana 8,Evento de evidencia,2026-11-22,id_evidencia,Usar solo _merge == both (21)
+eventos_complementarios_simulados_semana9.csv,Datos completamente sintéticos,Evento de evidencia,2026-11-22,id_evidencia,145 fechas válidas y cuatro anomalías introducidas
+indicadores_semana8_11_registros.csv,Práctica Semana 8,Registro académico apto,2026-10-18,documento + ficha,No sumar filas como si fueran eventos
