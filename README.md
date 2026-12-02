@@ -195,3 +195,76 @@ Las diferencias estadísticas identificadas no permiten establecer relaciones ca
 ### Conclusión
 
 La Semana 6 permitió fortalecer las habilidades de análisis de datos mediante el uso de herramientas estadísticas de Pandas. Se comprobó la importancia de validar los registros, definir correctamente los denominadores y documentar las limitaciones de los indicadores antes de interpretar sus resultados.
+
+
+
+
+
+## Semana 7 - Visualización y storytelling de datos
+
+### Objetivo
+
+Representar y comunicar los resultados del análisis académico
+mediante visualizaciones estadísticas e interactivas,
+garantizando la integridad y trazabilidad de los datos.
+
+### Fuente de datos
+
+- Archivo: data/processed/semana5_seguimiento_transformado.csv.
+- Fecha de corte: 18/10/2026.
+- Registros recibidos: 19.
+- Registros aptos: 11.
+- Registros excluidos: 8.
+- Cobertura analítica: 57,89 %.
+- Responsable de la transformación: Fernando José Zapa Portillo.
+
+### Tecnologías utilizadas
+
+- Python 3.12.2.
+- Pandas 3.0.6.
+- Matplotlib 3.11.2.
+- Seaborn 0.13.2.
+- Plotly 7.2.0.
+- Jupyter Notebook.
+
+### Actividades desarrolladas
+
+- Validación del universo heredado de la Semana 6.
+- Visualización de las categorías de prioridad.
+- Análisis de la distribución de calificaciones.
+- Generación de gráficos interactivos.
+- Comparación de escalas y análisis de sesgo visual.
+- Visualización de la cobertura analítica.
+- Comparación de prioridades por ciudad.
+- Elaboración de fichas técnicas y microinforme.
+- Propuesta de visualizaciones para un caso de ventas.
+
+### Archivos generados
+
+Los gráficos y archivos CSV de respaldo se encuentran
+en la carpeta outputs, identificados con el prefijo semana7_.
+
+### Reproducibilidad
+
+Abrir el notebook de la Semana 7, seleccionar el entorno
+virtual del proyecto y ejecutar todas las celdas en orden.
+
+Se utilizan rutas relativas y se conserva el archivo
+original de datos sin modificaciones.
+
+### Limitaciones
+
+Los datos son ficticios y tienen fines exclusivamente
+académicos. Se excluyen registros con conflictos de
+identidad, fechas posteriores al corte o información
+indispensable faltante.
+
+El tamaño reducido de la muestra impide generalizar
+los resultados o establecer relaciones de causalidad.
+
+### Conclusión
+
+La actividad permitió transformar los resultados
+estadísticos de las semanas anteriores en visualizaciones
+comprensibles, verificables y responsables, fortaleciendo
+las competencias de análisis y comunicación de datos.
